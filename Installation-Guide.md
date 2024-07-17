@@ -2,9 +2,11 @@
 
 ### For Objective-C
 
-    Step 1 - Add pod 'MOLPayXDK', '~> <put latest release version here>' to the Podfile, then Pod install.
+[view latest version](https://cocoapods.org/pods/fiuu-mobile-xdk-cocoapods)
 
-    Step 2 - Add #import <MOLPayXDK/MOLPayLib.h>
+    Step 1 - Add pod 'fiuu-mobile-xdk-cocoapods', '~> <put latest release version here>' to the Podfile, then Pod install. 
+
+    Step 2 - Add #import <fiuu-mobile-xdk-cocoapods/MOLPayLib.h>
 
     Step 3 - Add <MOLPayLibDelegate> to @interface
 
@@ -18,12 +20,12 @@
 
 ### For Swift
     
-    Step 1 - Add pod 'MOLPayXDK', '~> <put latest release version here>' to the Podfile, then Pod install.
+    Step 1 - Add pod 'fiuu-mobile-xdk-cocoapods', '~> <put latest release version here>' to the Podfile, then Pod install.
     
     Step 2 - Create a bridging header file for MOLPay XDK Obj-c framework.
     Then add the bridging header file to the Swift Compiler under Objective-C Bridging Header. (Refer https://developer.apple.com/library/content/documentation/Swift/Conceptual/BuildingCocoaApps/MixandMatch.html)
     
-    Step 3 - Add #import <MOLPayXDK/MOLPayLib.h> to the last line of the bridging header file.
+    Step 3 - Add #import <fiuu-mobile-xdk-cocoapods/MOLPayLib.h> to the last line of the bridging header file.
     
     Step 4 - Add MOLPayLibDelegate to the view controller class declaration
     
